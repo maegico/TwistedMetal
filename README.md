@@ -1,11 +1,7 @@
 My friends and I are working on a twisted metal clone for a game jam.
 This will be the setup requirements to contribute to this project.
 
-Technologies I am utilizing for this project:
-Unreal Engine 5.8.4
-Github
-Fork
-Git LFS
+Technologies I am utilizing for this project: Unreal Engine 5.8.4, Github, Fork, Git LFS
 
 I recommend downloading Git LFS and Fork before starting.
 This setup guide will only cover Fork. Other applications will work in place of Fork, but you are on your own and this guide won't cover that.
