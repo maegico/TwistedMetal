@@ -3,11 +3,11 @@ This will be the setup requirements to contribute to this project.
 
 Technologies I am utilizing for this project: Unreal Engine 5.8.4, Github, Fork, Git LFS
 
-I recommend downloading Git LFS and Fork before starting.
+I recommend downloading Fork before starting.
 This setup guide will only cover Fork. Other applications will work in place of Fork, but you are on your own and this guide won't cover that.
+Fork comes bundled with Git and Git LFS, so no need to install those yourself.
 
 Fork Website Link: https://git-fork.com/
-Git LFS Website Link: https://git-lfs.com/
 
 Once downloaded utilize Fork.
 
@@ -29,7 +29,9 @@ Choose a location for all the content to be downloaded.
   Name the project whatever you want (this is the repository name it is asking for).
 This will download it.
 
-Finally setup Git LFS (REQUIRED):
+Git LFS only needs to be setup by the repository creator. Everyone else should automatically have it initialized for that repository. Might have to get latest after the owner enables it.
+
+For repository creator: Setup Git LFS.
 In Fork with a repository open, go to the Repository menu option.
 Repository > Git LFS > Initialize
 
